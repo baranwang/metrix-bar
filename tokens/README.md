@@ -1,6 +1,6 @@
 # Tokens Dashboard for Metrix.Bar
 
-AI coding token usage, spend, desktop widgets, and shareable daily statement receipt dashboard (`.bar` v0, `v1.2.1`) for [Tokens (`tokens.ci`)](https://tokens.ci/).
+AI coding token usage, spend, desktop widgets, and shareable daily statement receipt dashboard (`.bar` v0, `v1.3.0`) for [Tokens (`tokens.ci`)](https://tokens.ci/).
 
 ## Features
 
@@ -64,8 +64,12 @@ Widgets share the dashboard's existing five-minute data polling. The system cont
 | `baseURL` | `string` | Yes | Base URL of the Tokens server (default: `https://tokens.ci`). |
 | `credentials` | `file` | No | Path to CLI credentials file (default: `~/.config/tokens/credentials.json`). |
 
+## Daily budget
+
+Set **Daily budget (USD)** to receive one local notification per account and usage day when the reported cost reaches your budget. Leave it blank or set it to zero to disable alerts.
+
 ## SHA-256
 
 ```text
-253bac972d1698ce096fb477f42be6b92dbd50cfe8da66969ccea2ee0e433942
+7f18e75b75c7eacdd1d185a501bf07d984f6c1ee8d03e90c406fdb9bd85c7ff4
 ```

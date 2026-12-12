@@ -23,7 +23,7 @@
       "name": "Tokens",
       "file": "tokens/tokens.bar",
       "protocol_version": "0",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "widget": true,
       "category": "ai",
       "description": "Monitor AI coding token usage, daily spend, model breakdown, and multi-device submissions on Tokens (tokens.ci).",
@@ -31,7 +31,7 @@
       "license": "AGPL-3.0-only",
       "homepage": "https://github.com/baranwang/metrix-bar/tree/main/tokens",
       "docs": "Reads your Tokens account automatically from ~/.config/tokens/credentials.json after running `tokens login`. If a private account only shows totals, click Connect Private Account to create and securely save a read token using your CLI login. Connecting enables Private Mode; it never makes the account public. Your CLI credentials and existing API token are preserved. You can also enter any GitHub username in Inputs to view a public profile without signing in, or paste a Read Token (tkr_…) into Private Read Token. Add a small, medium, or large Metrix.Bar widget through your system's widget picker and select Tokens.",
-      "sha256": "253bac972d1698ce096fb477f42be6b92dbd50cfe8da66969ccea2ee0e433942"
+      "sha256": "7f18e75b75c7eacdd1d185a501bf07d984f6c1ee8d03e90c406fdb9bd85c7ff4"
     },
     {
       "id": "tungshing",
