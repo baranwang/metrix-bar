@@ -1,12 +1,13 @@
 <bar protocol-version="0"
      id="tungshing"
      title="黄历"
-     version="1.0.0"
+     version="1.1.0"
      category="lifestyle"
      icon="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI4IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGQ9Ik0xMiA0QTggOCAwIDAgMSAxMiAyMEE0IDggMCAwIDAgMTIgNFoiLz48L3N2Zz4="
      description="每日农历、宜忌与时辰吉凶。"
      homepage="https://github.com/baranwang/tungshing"
      refresh="1m"
+     widget="true"
      material="solid">
   <permissions>
     <network origin="https://esm.sh" />
@@ -348,6 +349,26 @@ function hoursView(c) {
       taboos("忌", hour.avoids, c, true)));
 }
 
+function almanacWidget(size) {
+  const label = (value, props = {}) => h("Text", {text: value, maxLines: 1, ...props});
+  if (!today) return h("Column", {gap: 6},
+    label("黄历", {bold: true}), label(error ? "打开看板重试" : "正在加载…", {color: "secondary"}));
+
+  const large = size === "large";
+  const count = size === "small" ? 2 : large ? 8 : 4;
+  const activities = (prefix, list) => label(`${prefix}  ${list.slice(0, count).join("  ") || "无"}`,
+    {fontSize: 12, maxLines: large ? 3 : 1});
+  return h("Column", {gap: large ? 12 : 7},
+    label(`${today.solarLabel}  ${today.week}`, {fontSize: 11, color: "secondary"}),
+    label(today.lunar, {fontSize: large ? 30 : 22, bold: true}),
+    large ? label(today.pillars, {fontSize: 13}) : null,
+    size !== "small" ? label([today.festival, today.term].filter(Boolean).join(" · "), {color: "secondary", fontSize: 13}) : null,
+    activities("宜", today.recommends), activities("忌", today.avoids),
+    large && !error ? label(`${today.hours[clock.hourIndex].title} · ${today.hours[clock.hourIndex].range} · ${today.hours[clock.hourIndex].luck}`,
+      {fontSize: 14, color: "secondary"}) : null,
+    error ? label("更新失败", {color: "secondary", fontSize: 11}) : null);
+}
+
 export default {
   async scheduled(env) {
     await refresh(env);
@@ -366,11 +387,12 @@ export default {
     const retry = async () => { await refresh(lastEnv); };
     const body = day ? [dayView(c), hoursView(c)] : [
       h("Column", {height: 300, gap: 12, alignItems: "center", justify: "center"},
-        !error ? h("Spinner", {size: 20}) : null,
+        !error ? h("Spinner", {}) : null,
         text(error ? "暂时无法显示黄历" : "正在加载黄历…", {fontSize: 14, textColor: c.muted}),
         error ? h("Button", {key: "retry", text: "重试", onClick: retry}) : null),
     ];
     return {
+      widget: {small: almanacWidget("small"), medium: almanacWidget("medium"), large: almanacWidget("large")},
       tray: {
         title: today ? (env.inputs.trayFormat === "day" ? today.lunarDay : today.lunar) : "黄历",
         icon: today ? "data:image/svg+xml," + encodeURIComponent(moonSVG(today.moonDay)) : calendarIcon,

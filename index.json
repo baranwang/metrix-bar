@@ -38,13 +38,14 @@
       "name": "黄历",
       "file": "tungshing/tungshing.bar",
       "protocol_version": "0",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "lifestyle",
       "description": "每日农历、宜忌与时辰吉凶。",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI4IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGQ9Ik0xMiA0QTggOCAwIDAgMSAxMiAyMEE0IDggMCAwIDAgMTIgNFoiLz48L3N2Zz4=",
       "homepage": "https://github.com/baranwang/tungshing",
       "docs": "黄历在本机计算，首次使用需联网加载一次。「今天」和当前时辰按这台 Mac 的时区判断。",
-      "sha256": "d143b12970c3df03b1e71f123cf64f7cc0c06879464aa0cd22d14c71840d5fd9"
+      "sha256": "b8860a18983e738493adb98a4856d384fed4a3198643e173e6c55df04ccac421",
+      "widget": true
     }
   ]
 }
