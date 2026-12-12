@@ -1,6 +1,6 @@
 <bar protocol-version="0" widget="true"
      category="ai"
-     version="1.2.1"
+     version="1.3.0"
      icon="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDY0IDY0IiBmaWxsPSJub25lIj48ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiPjxwYXRoIGQ9Ik0xNCAxNWgzNiIvPjxwYXRoIGQ9Ik0zMiAxNXYzNCIvPjxwYXRoIGQ9Ik0yMiAyN2gyMCIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0yNC41IDM3aDE1IiBvcGFjaXR5PSIwLjUiLz48cGF0aCBkPSJNMjcgNDdoMTAiIG9wYWNpdHk9IjAuMyIvPjwvZz48L3N2Zz4="
      description="Monitor AI coding token usage, daily spend, model breakdown, and multi-device submissions on Tokens (tokens.ci)."
      license="AGPL-3.0-only"
@@ -53,6 +53,8 @@
            label="Tokens CLI Credentials"
            default="~/.config/tokens/credentials.json"
            help="Path to the credentials file written by `tokens login` (`~/.config/tokens/credentials.json`)." />
+    <input name="dailyBudget" type="number" label="Daily budget (USD)" min="0"
+           help="Notify once when today's cost reaches this amount. Leave blank or set to 0 to disable." />
   </inputs>
 
   <docs><![CDATA[Reads your Tokens account automatically from ~/.config/tokens/credentials.json after running `tokens login`. If a private account only shows totals, click Connect Private Account to create and securely save a read token using your CLI login. Connecting enables Private Mode; it never makes the account public. Your CLI credentials and existing API token are preserved. You can also enter any GitHub username in Inputs to view a public profile without signing in, or paste a Read Token (tkr_…) into Private Read Token. Add a small, medium, or large Metrix.Bar widget through your system's widget picker and select Tokens.]]></docs>
@@ -487,6 +489,7 @@ const I18N = {
   periodWeek: "7 Days",
   todayTitle: "Today",
   todayEmpty: "No usage recorded for today yet",
+  budgetReached: cost => `Daily budget reached · ${cost}`,
   latestActive: (d, tok, cost) => `Last active ${d} · ${tok} · ${cost}`,
   messagesUnit: n => `${n} msgs`,
   totalTokens: "Total Tokens",
@@ -1184,15 +1187,35 @@ async function loadDeviceDetail(deviceId) {
   $metrix.invalidate();
 }
 
+function checkBudget(profile) {
+  const budget = Number(syncInputs.env?.inputs?.dailyBudget);
+  if (!(budget > 0) || !profile || profile.banned) return;
+  // Evaluate the freshly fetched period, even if the all-time cache is older.
+  const days = profile.contributions || [];
+  const today = localDateKey();
+  const utc = new Date().toISOString().slice(0, 10);
+  const todayDay = days.find(d => d.date === today) || days.find(d => d.date === utc);
+  if (!todayDay || !(todayDay.totals?.cost >= budget)) return;
+  const key = `tokens.budget:${baseURL}:${resolvedUsername}`;
+  try {
+    if (localStorage.getItem(key) === todayDay.date) return;
+    $metrix.notify("Tokens", T().budgetReached(formatCost(todayDay.totals.cost, false)));
+    localStorage.setItem(key, todayDay.date);
+  } catch {}
+}
+
 function refresh() {
   if (inputErr || !baseURL) return Promise.resolve();
   if (inflight) return inflight;
   loading = true;
   $metrix.invalidate();
-  inflight = loadPeriodData(activePeriod)
+  const period = activePeriod;
+  const sig = syncInputs.sig;
+  inflight = loadPeriodData(period)
     .then(() => {
       error = "";
       loadedAt = Date.now();
+      if (sig === syncInputs.sig) checkBudget(profileCache.get(period));
       if (selectedDeviceId) {
         return loadDeviceDetail(selectedDeviceId);
       }
