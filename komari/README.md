@@ -31,5 +31,5 @@ Multi-server monitoring dashboard (`.bar` v0) for [Komari](https://komari-docume
 ## SHA-256
 
 ```text
-b2f3ef640a1c35b6a322178423c8f03c19d4f1bb98e07fb5dfb3c3457b9fcf18
+85b53c8053d0bc15c90b478b9cdb935c80e120f30d7da0a103873dc1cb8380a7
 ```
