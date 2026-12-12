@@ -43,5 +43,5 @@ metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fme
 Import `tungshing.bar` directly:
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Ftungshing%2Ftungshing.bar&sha256=d143b12970c3df03b1e71f123cf64f7cc0c06879464aa0cd22d14c71840d5fd9
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Ftungshing%2Ftungshing.bar&sha256=b8860a18983e738493adb98a4856d384fed4a3198643e173e6c55df04ccac421
 ```
