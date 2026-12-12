@@ -31,7 +31,7 @@ metrixbar://registry/add?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang
 Import `komari.bar` directly:
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Fkomari%2Fkomari.bar&sha256=b2f3ef640a1c35b6a322178423c8f03c19d4f1bb98e07fb5dfb3c3457b9fcf18
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Fkomari%2Fkomari.bar&sha256=d6c4dd81781f5643899a05a51bc19450469243cd7a77e8ee1aa118ae3235781c
 ```
 
 Import `tokens.bar` directly:

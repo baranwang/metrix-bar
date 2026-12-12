@@ -1,6 +1,6 @@
 <bar protocol-version="0"
      category="monitoring"
-     version="1.2.0"
+     version="1.2.2"
      icon="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDIwMCAyMDAiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSBzY2FsZSgwLjEsLTAuMSkiIGZpbGw9ImN1cnJlbnRDb2xvciI+PHBhdGggZD0iTTg0NCAxODc1IGMtNDAgLTcgLTg5IC0xOCAtMTEwIC0yNSAtNzEgLTIyIC0yMjAgLTEwMSAtMjc3IC0xNDUgLTgxCi02NSAtMTg4IC0xOTQgLTI0MCAtMjk0IC0xMzQgLTI1MyAtMTM0IC01NzAgMCAtODIzIDYxIC0xMTYgODkgLTE0NSAxNDYgLTE1Mwo0OCAtNyAxMTkgMTYgMTQ1IDQ3IDExIDE0IDYgMTcgLTM1IDIyIC02NCA5IC0xNjYgNTkgLTIxMCAxMDMgLTgwIDgxIC0xMzEKMTk0IC0xMDMgMjI4IDMwIDM2IDc0IDEyIDEwMCAtNTMgMTUgLTM3IDkwIC0xMTggMTE5IC0xMjcgMjEgLTYgNzEgMTAgNzEgMjMKMCA1IC0xOSAxNyAtNDIgMjggLTEzMyA2MCAtMjI3IDI0MyAtMjI4IDQ0NyAwIDEwMiAxOCAxNDcgNTkgMTQ3IDE2IDAgMzMgLTYKMzggLTEyIDQgLTcgOCAtNjAgOSAtMTE4IDEgLTE0MiAxMCAtMTYxIDQwIC04MSA0MCAxMDYgMTE1IDIyNiAyNTAgMzk2IDgxCjEwMyAxMTkgMTY2IDEyOSAyMTMgNCAxNyA5IDMyIDExIDMyIDMgMCAyMyAtOSA0NSAtMjEgbDQxIC0yMCAtOSAtNTIgYy0xNAotODggLTggLTE4NyAxNiAtMjQ4IDEyIC0zMSA1MCAtMTAzIDg0IC0xNjAgNzUgLTEyNSA4MyAtMTQzIDkyIC0yMDMgNCAtMjUgMTEKLTQ2IDE3IC00NiA1IDAgMzEgMjIgNTggNDkgOTEgOTEgMTM1IDIyMCAxMTEgMzI2IC03IDMxIC0yMiA3NyAtMzMgMTAxIC0xOAo0MiAtMTggNDcgLTQgNzAgOSAxMyAyMyAyNCAzMSAyNCAxMSAwIDQgMTggLTI0IDYzIGwtNDAgNjIgNDYgMjQgYzQ1IDIyIDQ3CjIzIDYwIDUgNzMgLTEwNCAxNjEgLTE4MiAyNTggLTIyOSA2NiAtMzMgMTkyIC03MiAyMDEgLTYyIDIgMiAtMzEgMjUgLTczIDUwCi0xMDQgNjIgLTE1MyAxMDkgLTE1MyAxNDggMCAyMiA3IDMyIDI1IDQxIDIxIDkgMjkgNyA1NyAtMTYgNDcgLTM4IDE3OSAtMTI2CjE5MCAtMTI2IDI0IDAgLTcwIDEwOCAtMTUxIDE3NCAtMjA1IDE2NyAtNDY2IDIzNyAtNzE3IDE5MXogTTEyNTYgMTQyOCBjMjUKLTY1IDgxIC0xNTQgMTI3IC0yMDMgMjggLTI5IDI5IC0yOSAyMiAtNSAtNCAxNCAtMjAgNDkgLTM2IDc5IC0xNiAzMCAtMjkgNjYKLTMwIDgwIDAgMTkgLTE0IDM3IC01NCA2OCBsLTUzIDQzIDI0IC02MnogTTU4NSAxMzEyIGMtODkgLTEzNiAtMTgyIC0zMDgKLTE3MyAtMzE4IDMgLTIgMjkgMTMgNTkgMzUgNjAgNDQgNTggNDMgOTUgODkgMjggMzUgNTAgMzkgOTIgMTggMTUgLTcgNjQgLTE2CjExMCAtMTkgbDgzIC01IC0xOCAyOCBjLTc1IDExOCAtMTA1IDE3NSAtMTI1IDIzNyAtMTMgNDAgLTI1IDczIC0yOCA3MyAtMyAwCi00NSAtNjIgLTk1IC0xMzh6IE0xNDgxIDEzMDEgYzQ3IC04MiAxODQgLTI1NyAxODcgLTIzOCA1IDI1IC0xNSAxMTMgLTQwIDE3OQotMjIgNTUgLTIzIDU2IC03NyA3MSAtMzEgNyAtNjQgMTggLTc1IDIyIC0xNiA3IC0xNiA0IDUgLTM0eiBNMTc2NiAxMzA5IGMtMjIKLTUgLTQxIC0xMSAtNDMgLTEyIC0xIC0yIDYgLTMxIDE3IC02NSA0NiAtMTQ2IDQ0IC0zMTIgLTUgLTQxOSAtMjAgLTQzIC0yMQotNTMgLTkgLTUzIDM2IDAgMTE0IDYyIDE0MCAxMTIgMjIgNDIgMTggMjM0IC02IDMzMyAtMzMgMTMxIC0yMyAxMjAgLTk0IDEwNHoKTTEyNDkgMTE1MyBjLTM2IC0xMzEgLTIwMSAtMjkzIC0yOTcgLTI5MyAtNDUgMCAtNjUgMzAgLTYzIDk0IGwxIDU1IC0zNyAtNgpjLTIxIC0zIC0zOSAtNyAtNDAgLTcgLTEgLTEgNyAtMjIgMTkgLTQ2IDMxIC02MyAzNSAtMTM3IDEwIC0xODcgLTQ4IC05MgotMTMzIC0xMjkgLTIyNiAtOTggLTI3IDkgLTQ5IDE1IC01MSAxMyAtNSAtNiAtMzUgLTY3IC0zNSAtNzIgMCAtMiAxNiAwIDM2IDYKNzEgMTkgMTA2IC0xMiA5MCAtODAgLTEzIC01NSAtMTMgLTU1IDQ4IC03NCAxNDEgLTQzIDM1NiAtNDcgNTQzIC05IDE4MCAzNwozMDcgMTAxIDM2MSAxODEgMjMgMzQgMjMgMzQgNCA1MCAtMzYgMjggLTM0IDUxIDcgMTE5IGwzOSA2MyAtMzggMzQgYy00NiA0MgotNTQgNDIgLTQ2IDQgMTAgLTUzIC0xMSAtMTI0IC00OSAtMTYwIC0zMCAtMjkgLTQzIC0zNCAtOTMgLTM4IC05NSAtNyAtMTYyCjM3IC0xODcgMTIyIC0zMyAxMDkgLTIgMjM3IDY2IDI3MiBsMjkgMTUgLTMyIDQ0IGMtMTggMjQgLTM2IDQ0IC0zOSA0NSAtNCAwCi0xMiAtMjEgLTIwIC00N3ogbS03OSAtNTQzIGMyNCAtMjQgMjUgLTMyIDUgLTc1IC0xNyAtMzQgLTUwIC01NSAtODkgLTU1IC02MAowIC05OCA4OCAtNTcgMTI5IDI5IDI5IDExMiAzMCAxNDEgMXogTTEzNTEgOTkxIGMtMzcgLTM3IC0xOSAtNzggNDAgLTg3IDI5Ci01IDQxIC0yIDU4IDE1IDI2IDI2IDI2IDMzIDQgNjAgLTI3IDMyIC03NiAzOCAtMTAyIDEyeiBNNjMwIDk4MyBjLTUyIC0xOQotNjYgLTcyIC0yNiAtOTggMjggLTE5IDY0IC0xMiA5NSAxNiA1MCA0NyAwIDEwNyAtNjkgODJ6IE0xMzEyIDg3OCBjLTcgLTcKLTEyIC0yNyAtMTIgLTQ1IDAgLTgyIDEyOCAtMTI1IDE5MCAtNjMgMjEgMjEgMjYgNjUgMTEgODggLTE3IDI4IC0xNjUgNDQKLTE4OSAyMHogTTY0MiA4NDkgYy02MiAtMjQgLTgyIC01NCAtNjQgLTk0IDI2IC01NyAxMzggLTcxIDE4OCAtMjQgMzggMzYgMzgKMTA2IDAgMTMxIC0xOSAxMyAtNjkgOCAtMTI0IC0xM3ogTTQ0NyA4NDAgYy00MSAtMTggLTM5IC0yNCAyMSAtNTQgMzYgLTE4IDM4Ci0xNCAyMyA0NSBsLTYgMjYgLTM4IC0xN3ogTTE3MTMgNTc5IGMtOTggLTQ4IC0xNzEgLTE4MCAtMTMzIC0yMzkgMTUgLTI0IDEwNwo3OSAxOTQgMjE4IGwyNiA0MiAtMjIgMCBjLTEzIDAgLTQyIC05IC02NSAtMjF6IE0xMzk1IDM5MSBsLTUwIC0xOCAzNiAtNCBjNDYKLTYgNTcgLTIgNjkgMjIgMTMgMjMgMTAgMjMgLTU1IDB6IE01NjYgMzkyIGMtMyAtNSAtMiAtMTggMSAtMzAgNiAtMjUgNDMgLTI5CjkwIC0xMSBsMjggMTEgLTUwIDE5IGMtNTYgMjEgLTYyIDIyIC02OSAxMXogTTQzNSAzNDEgbC0zMCAtNiA1MyAtNDIgYzYxIC00OQo4NSAtNTggMTA5IC00NCAxNyAxMCAxNyAxMCAxIDExIC0zNCAwIC02NiAyMyAtNzUgNTMgLTkgMzQgLTE1IDM3IC01OCAyOHoKTTEwNjAgMzM1IGMtMTM3IC0xMSAtMTQ5IC0xNCAtMjI1IC01MSAtODUgLTQyIC0xNzUgLTkzIC0xNzUgLTEwMCAwIC0xNyAxNzMKLTY0IDI0MSAtNjQgNDUgMCA0NSAwIDQxIDMwIC0yIDE3IDEgMzcgOCA0NSAxOCAyMiA5MyAyMCAxMTMgLTMgMjEgLTIzIDIxCi0zMSAyIC01MiAtMTQgLTE2IC0xMyAtMTggMTMgLTIzIDE2IC0zIDQ1IDAgNjYgNyBsMzYgMTMgLTI1IDExIGMtMzQgMTYgLTMyCjQ4IDUgNjcgNTYgMjkgMTA5IDExIDExMCAtMzcgMCAtMjUgNDcgLTE0IDEzNSAzMCA2NyAzNCA2OSAzNSA0NSA0NiAtMTQgNgotMjcgMTMgLTMwIDE3IC0zIDQgLTMwIDEyIC02MCAxOCAtMzAgNyAtNzMgMjMgLTk3IDM2IC0yMyAxNCAtNDUgMjQgLTUwIDI0Ci00IC0xIC03MyAtNyAtMTUzIC0xNHoiLz48L2c+PC9zdmc+"
      description="Monitor multi-server status, real-time bandwidth, total traffic, and historical load &amp; ping trends with Komari."
      license="AGPL-3.0-only"
@@ -128,7 +128,7 @@ const Icon = (name, size, color, extra) =>
 
 const I18N = {
   zh: {
-    onlineBadge: (on, total, off) => (off > 0 ? `${on}/${total} 在线` : `${on} 在线`),
+    onlineBadge: (on, off) => off ? `${off} 离线` : `${on} 在线`,
     onlineNodes: "在线节点",
     liveBandwidth: "实时带宽",
     totalTraffic: "累计流量",
@@ -229,7 +229,7 @@ const I18N = {
     procTitle: "进程",
   },
   en: {
-    onlineBadge: (on, total, off) => (off > 0 ? `${on}/${total} Online` : `${on} Online`),
+    onlineBadge: (on, off) => off ? `${off} Offline` : `${on} Online`,
     onlineNodes: "Online Nodes",
     liveBandwidth: "Live Bandwidth",
     totalTraffic: "Total Traffic",
@@ -1211,7 +1211,7 @@ function Header() {
   const titleText = activeNode
     ? activeNode.name
     : siteName || (baseURL ? new URL(baseURL).host : "Komari");
-  const allOnline = stats.total > 0 && stats.offline === 0;
+  const offlineNames = !activeNode && stats.offline ? nodes.filter(n => !n.status.online).map(n => n.name) : [];
 
   return h(
     "Column",
@@ -1239,9 +1239,15 @@ function Header() {
           })
         : stats.total > 0
         ? h("Badge", {
-            text: t.onlineBadge(stats.online, stats.total, stats.offline),
-            textColor: allOnline ? K.up : K.warn,
+            text: t.onlineBadge(stats.online, stats.offline),
+            textColor: stats.offline ? K.down : K.up,
             background: K.hover,
+          })
+        : null,
+      offlineNames.length
+        ? TX(offlineNames.join(", "), {
+            tw: "text-xs text-textMuted truncate min-w-0 shrink",
+            tooltip: offlineNames.join("\n"),
           })
         : null,
       h("Spacer"),
@@ -1308,7 +1314,9 @@ function ClusterSummary() {
   const s = clusterStats();
 
   const segCount = Math.min(Math.max(s.total, 1), 10);
-  const onlineSegs = s.total > 0 ? Math.round((s.online / s.total) * segCount) : 0;
+  // A mixed cluster must show both states even when a single outage rounds to zero.
+  const onlineSegs = !s.online ? 0 : !s.offline ? segCount
+    : Math.max(1, Math.min(segCount - 1, Math.round((s.online / s.total) * segCount)));
   const segments = [];
   for (let i = 0; i < segCount; i++) {
     const isOn = i < onlineSegs;

@@ -5,7 +5,7 @@ Multi-server monitoring dashboard (`.bar` v0) for [Komari](https://komari-docume
 ## Features
 
 - **Menu Bar / System Tray**: Monochrome adaptive Komari icon (`match-media` aware) with configurable tray metrics (`Online/Total · Total Bandwidth`, `Total Bandwidth`, `↑Up ↓Down`, or `Online/Total`).
-- **Cluster Overview**: 3-card header showing Online Nodes (with 10-segment status bar), Live Bandwidth, and Total Traffic.
+- **Cluster Overview**: 3-card header showing Online Nodes (with 10-segment status bar), Live Bandwidth, and Total Traffic. When nodes go offline, their names appear next to the status badge. Hover over the names to see the full list.
 - **Server Cards**:
   - 2×2 hardware grid (`CPU`, `Memory`, `Disk`, `Load`) with 14-segment capsule bars.
   - Live upload (`↑` Blue) and download (`↓` Green) rates with a 60-slot bidirectional mirrored wave sparkline and cumulative outbound/inbound traffic.
@@ -31,5 +31,5 @@ Multi-server monitoring dashboard (`.bar` v0) for [Komari](https://komari-docume
 ## SHA-256
 
 ```text
-b2f3ef640a1c35b6a322178423c8f03c19d4f1bb98e07fb5dfb3c3457b9fcf18
+d6c4dd81781f5643899a05a51bc19450469243cd7a77e8ee1aa118ae3235781c
 ```
