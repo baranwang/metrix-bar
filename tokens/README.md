@@ -1,6 +1,6 @@
 # Tokens Dashboard for Metrix.Bar
 
-AI coding token usage, spend, desktop widgets, and shareable daily statement receipt dashboard (`.bar` v0, `v1.2.1`) for [Tokens (`tokens.ci`)](https://tokens.ci/).
+AI coding token usage, spend, desktop widgets, and shareable daily statement receipt dashboard (`.bar` v0, `v1.3.1`) for [Tokens (`tokens.ci`)](https://tokens.ci/).
 
 ## Features
 
@@ -18,12 +18,12 @@ AI coding token usage, spend, desktop widgets, and shareable daily statement rec
   - 4 curated editorial OKLab backdrops (`Sage`, `Terracotta`, `Nordic`, `Charcoal`), date stepper (`‹ Date ›`), one-click headerless 2× PNG copy to clipboard, and PNG file export.
 - **Today Hero Overview**:
   - Live daily token total, today's leaderboard rank badge (`#N today`), daily spend, and message count.
-  - 5-category `TOKEN BREAKDOWN` bar and list (`Input`, `Output`, `Cache Read`, `Cache Write`, `Reasoning`).
+  - `TOKEN BREAKDOWN` bar and list for nonzero categories (`Input`, `Output`, `Cache Read`, `Cache Write`, `Reasoning`).
   - Collapsible `CLIENTS & MODELS` breakdown with client logos (`https://tokens.ci/clients/client-*`), model brand icons, per-model token/message stats, and `Fast` / `Standard` speed pills.
 - **Usage Detail (`All Time` / `30 Days` / `7 Days`)**:
   - 2×2 summary grid (`Total Tokens`, `Est. Cost`, `Active Days`, `Submissions`).
-  - `Token Breakdown` card with proportional bar and 5-row vertical breakdown.
   - `Daily Trend` area chart with `Tokens | Cost ($)` toggle.
+  - `Token Breakdown` card with a proportional bar and a row for each nonzero category.
   - Horizontally scrollable 53-week `Activity` contribution heatmap anchored to the latest week, with P92 token intensity grading and click-to-inspect daily breakdowns.
   - `Active Clients` pill strip, `Models` ranking card (`Tokens | Cost` toggle + `Show All N` expansion), and `Devices` card with automatic cloud session grouping (`Claude Code cloud` etc.), unmasked local device names, and single-device drill-down view.
 
@@ -67,5 +67,5 @@ Widgets share the dashboard's existing five-minute data polling. The system cont
 ## SHA-256
 
 ```text
-253bac972d1698ce096fb477f42be6b92dbd50cfe8da66969ccea2ee0e433942
+8f7ca36a96880a8aa7f04a7836a25ce2fc294245556f806b1b423abdb5eea22a
 ```

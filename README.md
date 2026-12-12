@@ -37,7 +37,7 @@ metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fme
 Import `tokens.bar` directly:
 
 ```text
-metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Ftokens%2Ftokens.bar&sha256=253bac972d1698ce096fb477f42be6b92dbd50cfe8da66969ccea2ee0e433942
+metrixbar://install?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaranwang%2Fmetrix-bar%2Fmain%2Ftokens%2Ftokens.bar&sha256=8f7ca36a96880a8aa7f04a7836a25ce2fc294245556f806b1b423abdb5eea22a
 ```
 
 Import `tungshing.bar` directly:
